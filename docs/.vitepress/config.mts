@@ -39,7 +39,8 @@ export default defineConfig({
       {
         text: '公开资料库',
         items: [
-          { text: '资料索引与交互演示', link: '/materials/overview' }
+          { text: '资料索引与交互演示', link: '/materials/overview' },
+          { text: 'AI 如何从文字接龙学会办事', link: '/materials/ai-cong-wenzi-jielong-xuehui-banshi' }
         ]
       }
     ],

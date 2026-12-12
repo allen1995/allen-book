@@ -16,6 +16,12 @@ const props = withDefaults(
   {
     items: () => [
       {
+        title: 'AI 如何从文字接龙学会办事',
+        category: '漫画',
+        summary: '12 页漫画解说：从 Token、幻觉、记忆、RAG、MCP 到智能体闭环的五步升级路线。',
+        link: '/materials/ai-cong-wenzi-jielong-xuehui-banshi'
+      },
+      {
         title: '三套艺术级主题实验室',
         category: '主题',
         summary: '交互式体验酸性金属、弥散光影与东方侘寂三种主题及其色板参数。',
