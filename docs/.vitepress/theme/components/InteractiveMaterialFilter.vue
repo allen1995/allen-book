@@ -16,6 +16,12 @@ const props = withDefaults(
   {
     items: () => [
       {
+        title: '腾讯云 FDE 认证课程（19 节完整版）',
+        category: '课程',
+        summary: '4 章 19 节智能体工程课：AI 与 Agent 基础、ADP 产品能力、五种模式实战、评测与调优。',
+        link: '/materials/fde-course/'
+      },
+      {
         title: 'AI 如何从文字接龙学会办事',
         category: '漫画',
         summary: '12 页漫画解说：从 Token、幻觉、记忆、RAG、MCP 到智能体闭环的五步升级路线。',
