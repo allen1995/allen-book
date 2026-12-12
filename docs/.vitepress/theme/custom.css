@@ -1,0 +1,177 @@
+/* ==========================================================================
+   Allen Book · 三套艺术级主题变量系统
+   01 acid : 酸性金属 · 瞬态交互
+   02 mesh : 弥散光影 · 迷幻玻璃
+   03 wabi : 东方侘寂 · 纸本策展
+   ========================================================================== */
+
+:root,
+html[data-book-theme='acid'] {
+  --book-bg: #0A0A0A;
+  --book-surface: #121212;
+  --book-surface-alt: #181818;
+  --book-accent: #D4FF00;
+  --book-accent-2: #FF2A5F;
+  --book-ink: #FFFFFF;
+  --book-ink-regular: #A3A3A3;
+  --book-ink-muted: #525252;
+  --book-border: #262626;
+
+  --vp-c-bg: #0A0A0A;
+  --vp-c-bg-alt: #101010;
+  --vp-c-bg-elv: #141414;
+  --vp-c-bg-soft: #121212;
+  --vp-c-divider: #262626;
+  --vp-c-gutter: #262626;
+  --vp-c-text-1: #FFFFFF;
+  --vp-c-text-2: #A3A3A3;
+  --vp-c-text-3: #6B6B6B;
+  --vp-c-brand-1: #D4FF00;
+  --vp-c-brand-2: #E5FF52;
+  --vp-c-brand-3: #BBE600;
+  --vp-c-brand-soft: rgba(212, 255, 0, 0.14);
+  --vp-button-brand-bg: #D4FF00;
+  --vp-button-brand-text: #0A0A0A;
+  --vp-button-brand-hover-bg: #FFFFFF;
+  --vp-button-brand-hover-text: #0A0A0A;
+  --vp-nav-bg-color: rgba(10, 10, 10, 0.78);
+  --vp-sidebar-bg-color: rgba(12, 12, 12, 0.86);
+  --vp-local-search-bg: #121212;
+
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #D4FF00 10%, #FFFFFF 60%, #FF2A5F 95%);
+  --vp-home-hero-image-background-image: radial-gradient(circle, rgba(212, 255, 0, 0.22) 0%, transparent 70%);
+
+  --vp-font-family-base: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif;
+  --vp-font-family-mono: 'JetBrains Mono', monospace;
+}
+
+html[data-book-theme='mesh'] {
+  --book-bg: #0F0C29;
+  --book-surface: rgba(255, 255, 255, 0.05);
+  --book-surface-alt: rgba(255, 255, 255, 0.08);
+  --book-accent: #38BDF8;
+  --book-accent-2: #FF4D8D;
+  --book-ink: #F8FAFC;
+  --book-ink-regular: #CBD5E1;
+  --book-ink-muted: #64748B;
+  --book-border: rgba(255, 255, 255, 0.12);
+
+  --vp-c-bg: #0F0C29;
+  --vp-c-bg-alt: rgba(15, 12, 41, 0.72);
+  --vp-c-bg-elv: rgba(24, 19, 64, 0.88);
+  --vp-c-bg-soft: rgba(255, 255, 255, 0.05);
+  --vp-c-divider: rgba(255, 255, 255, 0.12);
+  --vp-c-gutter: rgba(255, 255, 255, 0.1);
+  --vp-c-text-1: #F8FAFC;
+  --vp-c-text-2: #CBD5E1;
+  --vp-c-text-3: #94A3B8;
+  --vp-c-brand-1: #38BDF8;
+  --vp-c-brand-2: #FF4D8D;
+  --vp-c-brand-3: #6D28D9;
+  --vp-c-brand-soft: rgba(56, 189, 248, 0.16);
+  --vp-button-brand-bg: linear-gradient(135deg, #6D28D9, #38BDF8);
+  --vp-button-brand-text: #FFFFFF;
+  --vp-button-brand-hover-bg: linear-gradient(135deg, #FF4D8D, #38BDF8);
+  --vp-button-brand-hover-text: #FFFFFF;
+  --vp-nav-bg-color: rgba(15, 12, 41, 0.65);
+  --vp-sidebar-bg-color: rgba(15, 12, 41, 0.58);
+  --vp-local-search-bg: #151138;
+
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #F8FAFC 10%, #38BDF8 55%, #FF4D8D 95%);
+  --vp-home-hero-image-background-image: radial-gradient(circle, rgba(109, 40, 217, 0.42) 0%, transparent 70%);
+
+  --vp-font-family-base: 'Space Grotesk', 'Plus Jakarta Sans', 'PingFang SC', sans-serif;
+  --vp-font-family-mono: 'JetBrains Mono', monospace;
+}
+
+html[data-book-theme='wabi'] {
+  --book-bg: #EFECE6;
+  --book-surface: #E5E0D8;
+  --book-surface-alt: #DDD6CA;
+  --book-accent: #9E5A3C;
+  --book-accent-2: #231F20;
+  --book-ink: #231F20;
+  --book-ink-regular: #57524C;
+  --book-ink-muted: #7B746B;
+  --book-border: #D2CBC0;
+
+  --vp-c-bg: #EFECE6;
+  --vp-c-bg-alt: #E5E0D8;
+  --vp-c-bg-elv: #EFECE6;
+  --vp-c-bg-soft: #E5E0D8;
+  --vp-c-divider: #D2CBC0;
+  --vp-c-gutter: #D2CBC0;
+  --vp-c-text-1: #231F20;
+  --vp-c-text-2: #57524C;
+  --vp-c-text-3: #7B746B;
+  --vp-c-brand-1: #9E5A3C;
+  --vp-c-brand-2: #7D432A;
+  --vp-c-brand-3: #231F20;
+  --vp-c-brand-soft: rgba(158, 90, 60, 0.12);
+  --vp-button-brand-bg: #231F20;
+  --vp-button-brand-text: #EFECE6;
+  --vp-button-brand-hover-bg: #9E5A3C;
+  --vp-button-brand-hover-text: #EFECE6;
+  --vp-nav-bg-color: rgba(239, 236, 230, 0.88);
+  --vp-sidebar-bg-color: rgba(229, 224, 216, 0.72);
+  --vp-local-search-bg: #EFECE6;
+
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #231F20 20%, #9E5A3C 90%);
+  --vp-home-hero-image-background-image: radial-gradient(circle, rgba(158, 90, 60, 0.16) 0%, transparent 70%);
+
+  --vp-font-family-base: 'Noto Serif SC', 'Cormorant Garamond', Georgia, serif;
+  --vp-font-family-mono: 'JetBrains Mono', monospace;
+}
+
+body {
+  transition: background-color 0.4s cubic-bezier(0.16, 1, 0.3, 1), color 0.35s ease;
+}
+
+/* 确保内容层在动态背景画布之上 */
+.Layout {
+  position: relative;
+  z-index: 1;
+}
+
+/* Mesh 主题下透明化主容器并赋予导航/侧栏毛玻璃效果 */
+html[data-book-theme='mesh'] .Layout,
+html[data-book-theme='mesh'] .VPContent {
+  background: transparent;
+}
+
+html[data-book-theme='mesh'] .VPNavBar,
+html[data-book-theme='mesh'] .VPSidebar,
+html[data-book-theme='acid'] .VPNavBar {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+html[data-book-theme='mesh'] .VPFeature {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+html[data-book-theme='acid'] .VPFeature {
+  background: rgba(18, 18, 18, 0.85);
+  border: 1px solid #262626;
+}
+
+html[data-book-theme='acid'] .VPFeature:hover {
+  border-color: #D4FF00;
+}
+
+html[data-book-theme='wabi'] .VPFeature {
+  background: #E5E0D8;
+  border: 1px solid #D2CBC0;
+}
+
+.font-syne { font-family: 'Syne', 'Space Grotesk', sans-serif; }
+.font-space { font-family: 'Space Grotesk', sans-serif; }
+.font-mono-tech { font-family: 'JetBrains Mono', monospace; }
+.font-serif-cn { font-family: 'Noto Serif SC', Georgia, serif; }
+.font-cormorant { font-family: 'Cormorant Garamond', serif; }
