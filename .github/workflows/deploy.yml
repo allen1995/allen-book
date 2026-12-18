@@ -1,4 +1,4 @@
-name: Deploy VitePress site to Pages
+name: Deploy mdBook site to Pages
 
 on:
   push:
@@ -20,27 +20,33 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
-      - name: Setup Node
-        uses: actions/setup-node@v4
+      - name: Setup mdBook
+        uses: peaceiris/actions-mdbook@v2
         with:
-          node-version: 20
+          mdbook-version: '0.5.4'
 
       - name: Setup Pages
         uses: actions/configure-pages@v4
 
-      - name: Install dependencies
-        run: npm install
+      - name: Build with mdBook
+        run: mdbook build
 
-      - name: Build with VitePress
-        run: npm run docs:build
+      - name: Copy raw Markdown files and build download bundles
+        run: |
+          cd src
+          find . -name '*.md' ! -name 'SUMMARY.md' -exec cp --parents {} ../book/ \;
+          cat topics/ai-agent/fde-course/index.md \
+              topics/ai-agent/fde-course/chapter-1.md \
+              topics/ai-agent/fde-course/chapter-2.md \
+              topics/ai-agent/fde-course/chapter-3.md \
+              topics/ai-agent/fde-course/chapter-4.md > ../book/topics/ai-agent/fde-course/fde-course-full.md
+          zip -r ../book/allen-book-markdown.zip . -i '*.md' -x 'SUMMARY.md'
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: docs/.vitepress/dist
+          path: book
 
   deploy:
     environment:

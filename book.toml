@@ -1,0 +1,15 @@
+[book]
+title = "Allen Book"
+description = "公开资料、技术笔记与课程整理"
+language = "zh-CN"
+src = "src"
+
+[build]
+build-dir = "book"
+
+[output.html]
+git-repository-url = "https://github.com/allen1995/allen-book"
+default-theme = "coal"
+preferred-dark-theme = "coal"
+additional-css = ["theme/custom.css"]
+additional-js = ["theme/theme-switcher.js"]

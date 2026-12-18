@@ -1,7 +1,3 @@
----
-title: AI 如何从文字接龙学会办事
-description: 12 页漫画版 LLM → Agent 升级指南：提示词、记忆、RAG、工具与 MCP、智能体闭环
----
 
 # AI 如何从文字接龙学会办事
 
@@ -18,8 +14,8 @@ description: 12 页漫画版 LLM → Agent 升级指南：提示词、记忆、R
 
 ## 原文档
 
-- [在线打开 PDF](/materials/ai-cong-wenzi-jielong-xuehui-banshi.pdf)
-- [下载 PDF](/materials/ai-cong-wenzi-jielong-xuehui-banshi.pdf)（约 56 MB，扫描级画质，建议 WiFi 下打开）
+- [在线打开 PDF](./ai-cong-wenzi-jielong-xuehui-banshi.pdf)
+- [下载 PDF](./ai-cong-wenzi-jielong-xuehui-banshi.pdf)（约 56 MB，扫描级画质，建议 WiFi 下打开）
 
 ## 主线：五步升级路线
 

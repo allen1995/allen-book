@@ -1,6 +1,3 @@
----
-title: 第 1 章 · AI 与 Agent 基础
----
 
 # 第 1 章 · AI 与 Agent 基础
 

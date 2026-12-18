@@ -1,0 +1,424 @@
+/* ==========================================================================
+   Allen Book · 三套艺术级主题 (Acid Metal / Diffused Mesh / Wabi-Sabi)
+   ========================================================================== */
+
+:root,
+html[data-book-theme="acid"] {
+  --ab-bg: #0A0A0A;
+  --ab-surface: #121212;
+  --ab-surface-2: #181818;
+  --ab-accent: #D4FF00;
+  --ab-accent-2: #FF2A5F;
+  --ab-ink: #FFFFFF;
+  --ab-ink-regular: #D4D4D4;
+  --ab-ink-muted: #737373;
+  --ab-border: #262626;
+  --ab-nav-bg: rgba(10, 10, 10, 0.84);
+  --ab-sidebar-bg: rgba(14, 14, 14, 0.94);
+  --ab-code-bg: #141414;
+  --ab-quote-bg: rgba(212, 255, 0, 0.05);
+  --ab-font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", sans-serif;
+  --ab-font-heading: 'Syne', 'Space Grotesk', "PingFang SC", sans-serif;
+
+  /* mdBook native variables */
+  --bg: var(--ab-bg);
+  --fg: var(--ab-ink-regular);
+  --sidebar-bg: var(--ab-sidebar-bg);
+  --sidebar-fg: var(--ab-ink-regular);
+  --sidebar-non-existant: var(--ab-ink-muted);
+  --sidebar-active: var(--ab-accent);
+  --sidebar-spacer: var(--ab-border);
+  --scrollbar: var(--ab-border);
+  --icons: var(--ab-ink-regular);
+  --icons-hover: var(--ab-accent);
+  --links: var(--ab-accent);
+  --inline-code-color: var(--ab-accent);
+  --theme-popup-bg: var(--ab-surface);
+  --theme-popup-border: var(--ab-border);
+  --theme-hover: var(--ab-surface-2);
+  --quote-bg: var(--ab-quote-bg);
+  --quote-border: var(--ab-accent);
+  --table-border-color: var(--ab-border);
+  --table-header-bg: var(--ab-surface);
+  --table-alternate-bg: rgba(255, 255, 255, 0.02);
+  --searchbar-border-color: var(--ab-border);
+  --searchbar-bg: var(--ab-surface);
+  --searchbar-fg: var(--ab-ink);
+  --searchbar-shadow-color: rgba(0, 0, 0, 0.45);
+  --searchresults-header-fg: var(--ab-accent);
+  --searchresults-border-color: var(--ab-border);
+  --searchresults-li-bg: var(--ab-surface);
+  --search-mark-bg: rgba(212, 255, 0, 0.28);
+}
+
+html[data-book-theme="mesh"] {
+  --ab-bg: #0F0C29;
+  --ab-surface: rgba(255, 255, 255, 0.055);
+  --ab-surface-2: rgba(255, 255, 255, 0.09);
+  --ab-accent: #38BDF8;
+  --ab-accent-2: #FF4D8D;
+  --ab-ink: #F8FAFC;
+  --ab-ink-regular: #CBD5E1;
+  --ab-ink-muted: #64748B;
+  --ab-border: rgba(255, 255, 255, 0.12);
+  --ab-nav-bg: rgba(15, 12, 41, 0.72);
+  --ab-sidebar-bg: rgba(15, 12, 41, 0.88);
+  --ab-code-bg: rgba(15, 12, 41, 0.65);
+  --ab-quote-bg: rgba(56, 189, 248, 0.08);
+  --ab-font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", sans-serif;
+  --ab-font-heading: 'Space Grotesk', "PingFang SC", sans-serif;
+
+  --bg: var(--ab-bg);
+  --fg: var(--ab-ink-regular);
+  --sidebar-bg: var(--ab-sidebar-bg);
+  --sidebar-fg: var(--ab-ink-regular);
+  --sidebar-non-existant: var(--ab-ink-muted);
+  --sidebar-active: var(--ab-accent);
+  --sidebar-spacer: var(--ab-border);
+  --scrollbar: var(--ab-border);
+  --icons: var(--ab-ink-regular);
+  --icons-hover: var(--ab-accent);
+  --links: var(--ab-accent);
+  --inline-code-color: #7DD3FC;
+  --theme-popup-bg: #17133B;
+  --theme-popup-border: var(--ab-border);
+  --theme-hover: var(--ab-surface-2);
+  --quote-bg: var(--ab-quote-bg);
+  --quote-border: var(--ab-accent);
+  --table-border-color: var(--ab-border);
+  --table-header-bg: rgba(255, 255, 255, 0.06);
+  --table-alternate-bg: rgba(255, 255, 255, 0.025);
+  --searchbar-border-color: var(--ab-border);
+  --searchbar-bg: rgba(255, 255, 255, 0.07);
+  --searchbar-fg: var(--ab-ink);
+  --searchbar-shadow-color: rgba(15, 12, 41, 0.6);
+  --searchresults-header-fg: var(--ab-accent);
+  --searchresults-border-color: var(--ab-border);
+  --searchresults-li-bg: rgba(255, 255, 255, 0.05);
+  --search-mark-bg: rgba(56, 189, 248, 0.28);
+}
+
+html[data-book-theme="wabi"] {
+  --ab-bg: #EFECE6;
+  --ab-surface: #E5E0D8;
+  --ab-surface-2: #DDD6CA;
+  --ab-accent: #9E5A3C;
+  --ab-accent-2: #231F20;
+  --ab-ink: #231F20;
+  --ab-ink-regular: #46413C;
+  --ab-ink-muted: #7B746B;
+  --ab-border: #D2CBC0;
+  --ab-nav-bg: rgba(239, 236, 230, 0.88);
+  --ab-sidebar-bg: #E8E3DA;
+  --ab-code-bg: #E5E0D8;
+  --ab-quote-bg: rgba(158, 90, 60, 0.07);
+  --ab-font-body: 'Noto Serif SC', Georgia, "PingFang SC", serif;
+  --ab-font-heading: 'Noto Serif SC', 'Cormorant Garamond', Georgia, serif;
+
+  --bg: var(--ab-bg);
+  --fg: var(--ab-ink-regular);
+  --sidebar-bg: var(--ab-sidebar-bg);
+  --sidebar-fg: var(--ab-ink-regular);
+  --sidebar-non-existant: var(--ab-ink-muted);
+  --sidebar-active: var(--ab-accent);
+  --sidebar-spacer: var(--ab-border);
+  --scrollbar: var(--ab-border);
+  --icons: var(--ab-ink-regular);
+  --icons-hover: var(--ab-accent);
+  --links: var(--ab-accent);
+  --inline-code-color: #7D4329;
+  --theme-popup-bg: var(--ab-bg);
+  --theme-popup-border: var(--ab-border);
+  --theme-hover: var(--ab-surface-2);
+  --quote-bg: var(--ab-quote-bg);
+  --quote-border: var(--ab-accent);
+  --table-border-color: var(--ab-border);
+  --table-header-bg: var(--ab-surface);
+  --table-alternate-bg: rgba(35, 31, 32, 0.025);
+  --searchbar-border-color: var(--ab-border);
+  --searchbar-bg: #F6F4EF;
+  --searchbar-fg: var(--ab-ink);
+  --searchbar-shadow-color: rgba(35, 31, 32, 0.12);
+  --searchresults-header-fg: var(--ab-accent);
+  --searchresults-border-color: var(--ab-border);
+  --searchresults-li-bg: var(--ab-surface);
+  --search-mark-bg: rgba(158, 90, 60, 0.22);
+}
+
+/* ==========================================================================
+   全局背景画布与宣纸纹理层
+   ========================================================================== */
+#ab-ambient-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+#ab-paper-grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E");
+}
+
+html[data-book-theme="wabi"] #ab-paper-grain {
+  opacity: 1;
+}
+
+/* ==========================================================================
+   基础排版与页面容器
+   ========================================================================== */
+html, body {
+  background-color: var(--ab-bg);
+  color: var(--ab-ink-regular);
+  font-family: var(--ab-font-body);
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+.page-wrapper {
+  position: relative;
+  z-index: 2;
+  background: transparent;
+}
+
+.content {
+  background: transparent;
+}
+
+.content main {
+  max-width: 860px;
+  padding-bottom: 4rem;
+}
+
+.content h1,
+.content h2,
+.content h3,
+.content h4 {
+  color: var(--ab-ink);
+  font-family: var(--ab-font-heading);
+  letter-spacing: -0.015em;
+}
+
+.content h1 {
+  font-weight: 800;
+  border-bottom: 1px solid var(--ab-border);
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+html[data-book-theme="mesh"] .content h1 {
+  background: linear-gradient(90deg, #F8FAFC 0%, #38BDF8 55%, #FF4D8D 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+html[data-book-theme="wabi"] .content h1 {
+  font-weight: 600;
+}
+
+.content p,
+.content li {
+  line-height: 1.85;
+}
+
+.content a {
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.content a:hover {
+  border-bottom-color: var(--ab-accent);
+}
+
+/* ==========================================================================
+   顶部菜单栏 + 主题切换胶囊
+   ========================================================================== */
+.menu-bar {
+  background-color: var(--ab-nav-bg);
+  border-bottom: 1px solid var(--ab-border);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.menu-title {
+  color: var(--ab-ink);
+  font-family: var(--ab-font-heading);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+/* 隐藏 mdBook 原生主题下拉按钮，改用三套主题胶囊 */
+#theme-toggle.icon-button {
+  display: none;
+}
+
+.ab-theme-pills {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px;
+  border-radius: 9999px;
+  border: 1px solid var(--ab-border);
+  background: var(--ab-surface);
+  margin-right: 10px;
+}
+
+.ab-theme-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  border: none;
+  background: transparent;
+  color: var(--ab-ink-muted);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+  font-family: 'Plus Jakarta Sans', "PingFang SC", sans-serif;
+}
+
+.ab-theme-pill:hover {
+  color: var(--ab-ink);
+}
+
+.ab-theme-pill .ab-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  flex-shrink: 0;
+}
+
+.ab-theme-pill[data-target="acid"].is-active {
+  background-color: #D4FF00;
+  color: #0A0A0A;
+}
+
+.ab-theme-pill[data-target="mesh"].is-active {
+  background: linear-gradient(135deg, rgba(109, 40, 217, 0.85), rgba(56, 189, 248, 0.7));
+  color: #FFFFFF;
+}
+
+.ab-theme-pill[data-target="wabi"].is-active {
+  background-color: #231F20;
+  color: #EFECE6;
+}
+
+.ab-download-md-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 11px;
+  margin-right: 8px;
+  border-radius: 9999px;
+  border: 1px solid var(--ab-border);
+  background: var(--ab-surface);
+  color: var(--ab-ink-regular);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+  font-family: 'Plus Jakarta Sans', "PingFang SC", sans-serif;
+}
+
+.ab-download-md-btn:hover {
+  border-color: var(--ab-accent);
+  color: var(--ab-accent);
+}
+
+@media (max-width: 760px) {
+  .ab-theme-pill span.ab-label,
+  .ab-download-md-btn span.ab-label {
+    display: none;
+  }
+  .ab-theme-pill {
+    padding: 5px 7px;
+  }
+}
+
+/* ==========================================================================
+   侧边栏、卡片、表格、代码块与引用
+   ========================================================================== */
+.sidebar {
+  border-right: 1px solid var(--ab-border);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.chapter li.chapter-item a {
+  border-radius: 6px;
+  padding: 5px 8px;
+  transition: background-color 0.18s ease, color 0.18s ease, padding-left 0.18s ease;
+}
+
+html[data-book-theme="acid"] .chapter li.chapter-item a.active {
+  background-color: rgba(212, 255, 0, 0.1);
+  color: #D4FF00;
+  font-weight: 600;
+}
+
+html[data-book-theme="mesh"] .chapter li.chapter-item a.active {
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.16), rgba(255, 77, 141, 0.08));
+  color: #38BDF8;
+  font-weight: 600;
+}
+
+html[data-book-theme="wabi"] .chapter li.chapter-item a.active {
+  background-color: rgba(158, 90, 60, 0.12);
+  color: #9E5A3C;
+  font-weight: 600;
+}
+
+.content blockquote {
+  border-left: 3px solid var(--ab-accent);
+  background-color: var(--ab-quote-bg);
+  border-radius: 0 10px 10px 0;
+  padding: 0.75rem 1.25rem;
+}
+
+.content table {
+  border-collapse: collapse;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--ab-border);
+}
+
+.content table th {
+  font-family: var(--ab-font-heading);
+  color: var(--ab-ink);
+  font-weight: 600;
+}
+
+.content pre {
+  border: 1px solid var(--ab-border);
+  border-radius: 10px;
+  background-color: var(--ab-code-bg) !important;
+}
+
+.content code {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.content img {
+  border-radius: 12px;
+  border: 1px solid var(--ab-border);
+}
+
+html[data-book-theme="mesh"] .content table,
+html[data-book-theme="mesh"] .content pre {
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
