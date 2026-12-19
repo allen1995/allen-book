@@ -13,6 +13,7 @@
 | 资料 | Markdown 下载 | 附件 / 说明 |
 | --- | --- | --- |
 | AI 如何从文字接龙学会办事 | <a href="#" data-md-href="./topics/ai-agent/ai-cong-wenzi-jielong-xuehui-banshi.md" download="ai-cong-wenzi-jielong-xuehui-banshi.md">下载 .md</a> | <a href="./topics/ai-agent/ai-cong-wenzi-jielong-xuehui-banshi.pdf" download="ai-cong-wenzi-jielong-xuehui-banshi.pdf">下载原版 .pdf</a>（约 56 MB） |
+| 蒜鸟获客（suanniao-lead-hunter） | <a href="#" data-md-href="./topics/ai-agent/suanniao-lead-hunter.md" download="suanniao-lead-hunter.md">下载 .md</a> | <a href="./topics/ai-agent/suanniao-lead-hunter.zip" download="suanniao-lead-hunter.zip">下载技能包 .zip</a>（约 87 KB） |
 | 腾讯云 FDE 认证课程（全 4 章合集） | <a href="#" data-md-href="./topics/ai-agent/fde-course/fde-course-full.md" download="fde-course-full.md">下载整本 .md</a> | 合并课程概览与第 1–4 章完整正文 |
 | ↳ 第 1 章 · AI 与 Agent 基础 | <a href="#" data-md-href="./topics/ai-agent/fde-course/chapter-1.md" download="chapter-1.md">下载 .md</a> | 单章正文 |
 | ↳ 第 2 章 · ADP 产品能力 | <a href="#" data-md-href="./topics/ai-agent/fde-course/chapter-2.md" download="chapter-2.md">下载 .md</a> | 单章正文 |
